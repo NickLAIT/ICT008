@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fsouz\\Desktop\\Fernando\\04. Assessments Clientes\\07. Nick AIT\\ICT008\\My Recipes Library 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{906DD0F7-0255-4304-8799-8E17A92C9C17}|My Recipes Library 2.vcxproj|C:\\Users\\fsouz\\Desktop\\Fernando\\04. Assessments Clientes\\07. Nick AIT\\ICT008\\My Recipes Library 2\\My Recipes Library 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{906DD0F7-0255-4304-8799-8E17A92C9C17}|My Recipes Library 2.vcxproj|solutionrelative:My Recipes Library 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "My Recipes Library 2.cpp",
+              "DocumentMoniker": "C:\\Users\\fsouz\\Desktop\\Fernando\\04. Assessments Clientes\\07. Nick AIT\\ICT008\\My Recipes Library 2\\My Recipes Library 2.cpp",
+              "RelativeDocumentMoniker": "My Recipes Library 2.cpp",
+              "ToolTip": "C:\\Users\\fsouz\\Desktop\\Fernando\\04. Assessments Clientes\\07. Nick AIT\\ICT008\\My Recipes Library 2\\My Recipes Library 2.cpp*",
+              "RelativeToolTip": "My Recipes Library 2.cpp*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T22:38:51.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

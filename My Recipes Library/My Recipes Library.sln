@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "My Recipes Library", "My Recipes Library.vcxproj", "{5F0DDB71-561C-43DF-900B-AE23322132BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Debug|x64.ActiveCfg = Debug|x64
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Debug|x64.Build.0 = Debug|x64
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Debug|x86.ActiveCfg = Debug|Win32
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Debug|x86.Build.0 = Debug|Win32
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Release|x64.ActiveCfg = Release|x64
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Release|x64.Build.0 = Release|x64
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Release|x86.ActiveCfg = Release|Win32
+		{5F0DDB71-561C-43DF-900B-AE23322132BF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3CB2CFD-A709-4C59-B9D0-5B77A537CDC6}
+	EndGlobalSection
+EndGlobal
